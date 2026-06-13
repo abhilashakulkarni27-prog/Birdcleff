@@ -19,8 +19,8 @@ The objective is to identify bird species from audio recordings.
 ## Repository Contents
 
 * `precomputation.py` – Audio preprocessing and spectrogram generation.
-* `Label_precomputation.ipynb` – Label preparation pipeline.
 * `model_3_data_augmentation.ipynb` – Model training and experimentation notebook.
+* Model weights of the trained model.
 
 ## Future Improvements
 
